@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JUMAN AWAD AI</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;background:#101010;color:white;
+font-family:Arial,sans-serif;
+}
+header{
+padding:25px 15px;text-align:center;
+background:#191919;border-bottom:1px solid #bd963d;
+}
+h1{color:#d8b45b;font-size:27px}
+header p{color:#aaa}
+main{padding:18px;max-width:600px;margin:auto}
+.card{
+background:#1d1d1d;border:1px solid #393939;
+border-radius:15px;padding:18px;margin-bottom:16px;
+}
+h2{color:#e0bd68;font-size:19px}
+button{
+background:#c9a34c;color:#111;
+border:0;border-radius:10px;padding:13px;
+font-weight:bold;font-size:15px;width:100%;
+margin-top:10px;
+}
+textarea{
+width:100%;height:100px;background:#111;
+color:white;border:1px solid #555;
+border-radius:10px;padding:12px;
+font-size:15px;
+}
+input{max-width:100%;margin:12px 0}
+.preview{max-width:100%;border-radius:12px;margin-top:12px}
+.small{color:#aaa;font-size:13px}
+footer{text-align:center;color:#aaa;padding:25px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>✦ JUMAN AWAD AI ✦</h1>
+<p>منصتك للذكاء الاصطناعي والإبداع</p>
+</header>
+
+<main>
+
+<div class="card">
+<h2>🎬 تحويل النص إلى فيديو</h2>
+<textarea placeholder="اكتب وصف الفيديو الذي تريد إنشاءه..."></textarea>
+<button onclick="coming()">إنشاء الفيديو</button>
+</div>
+
+<div class="card">
+<h2>🖼️ تحويل الصورة إلى فيديو</h2>
+<input type="file" accept="image/*" onchange="preview(this,'pic')">
+<img id="pic" class="preview" hidden>
+<textarea placeholder="كيف تريد تحريك الصورة؟"></textarea>
+<button onclick="coming()">تحويل الصورة إلى فيديو</button>
+</div>
+
+<div class="card">
+<h2>🎨 إنشاء الصور بالذكاء الاصطناعي</h2>
+<textarea placeholder="اكتب وصف الصورة التي تريدها..."></textarea>
+<button onclick="coming()">إنشاء صورة</button>
+</div>
+
+<div class="card">
+<h2>🎙️ تحويل النص إلى كلام</h2>
+<textarea placeholder="اكتب النص الذي تريد تحويله إلى صوت..."></textarea>
+<button onclick="coming()">إنشاء الصوت</button>
+</div>
+
+<div class="card">
+<h2>📁 أعمالي</h2>
+<p class="small">ستظهر هنا الصور والفيديوهات التي تنشئها.</p>
+</div>
+
+<div class="card">
+<h2>⚙️ الإعدادات</h2>
+<p>اللغة: العربية</p>
+<p>الاسم: JUMAN AWAD AI</p>
+</div>
+
+</main>
+
+<footer>
+JUMAN AWAD AI © 2026
+</footer>
+
+<script>
+function coming(){
+alert("سيتم تفعيل خدمة الذكاء الاصطناعي بعد ربط محرك التوليد.");
+}
+function preview(input,id){
+if(input.files && input.files[0]){
+let img=document.getElementById(id);
+img.src=URL.createObjectURL(input.files[0]);
+img.hidden=false;
+}
+}
+</script>
+</body>
+</html>
